@@ -1,6 +1,10 @@
-# Carrier View for SDR# — preview 0.1.3
+# Carrier View for SDR# — preview 0.1.4
 
 A high-resolution carrier spectrum and waterfall for SDR# 1922 Beta, Windows x64 / .NET 10. Inspect offsets beyond Micro Tuner's ±30 Hz view, tune a plotted carrier, or select it for the native AM Co-Channel Canceller.
+
+## Version display — 0.1.4
+
+The installed **0.1.4.0** version is permanently visible above the compact waterfall, including when Carrier View is disabled. It is also shown in the full panel’s command row, floating window title, and Show/Hide button. Carrier analysis, clicking, tuning, CCC selection and display processing are unchanged from 0.1.3.
 
 ## Install
 
@@ -65,3 +69,7 @@ Original IQ files and the user's SDR# installation are not modified by developme
 The source ZIP is for developers. Put its `CarrierView` and `Shared` folders beside `lib` in Airspy's VDK, follow the VDK runtime setup instructions and build with `dotnet build -c Release`. It requires the .NET 10 SDK. SDR#, VDK binaries, recordings, personal configuration and development probes are excluded.
 
 Keep `LICENSE.txt` with redistribution. The Airspy VDK license and its Airspy ecosystem restriction apply.
+
+## 0.1.4 validation
+
+The Release build completed with zero warnings and zero errors. The installed release DLL was loaded in isolated native SDR# 1922. Checks verified the compact version line with Carrier View disabled and enabled, the full-panel version label, and legibility at 190 pixels wide in native light and dark themes. The IQ analyzer, carrier graph, native tuning/CCC adapter and waterfall scaling source files are byte-identical to 0.1.3; their earlier signal-processing tests were not repeated for this presentation-only release. Other display scaling settings and docking arrangements remain for user testing.
