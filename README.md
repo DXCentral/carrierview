@@ -1,4 +1,4 @@
-# Carrier View for SDR# — preview 0.1.2
+# Carrier View for SDR# — preview 0.1.3
 
 A high-resolution carrier spectrum and waterfall for SDR# 1922 Beta, Windows x64 / .NET 10. Inspect offsets beyond Micro Tuner's ±30 Hz view, tune a plotted carrier, or select it for the native AM Co-Channel Canceller.
 
@@ -8,7 +8,7 @@ A high-resolution carrier spectrum and waterfall for SDR# 1922 Beta, Windows x64
 2. The DLL belongs at `Plugins/SDRSharp.CarrierView/SDRSharp.CarrierView.dll`. Keep one copy; store backups outside SDR# and its Plugins folders.
 3. Open **Menu → Plugins → Navigation : Carrier View**. The compact panel defaults to **Show Carrier View**. Open the full window and check **Enabled**.
 
-The compact panel includes a small **read-only waterfall preview beneath Show/Hide**. It follows the current view and continues updating while the full window is hidden. It also respects **Freeze**. Its mouse buttons and wheel do not tune, zoom, pan or select a CCC target; open the full window for those controls. The preview shares the existing IQ analysis rather than starting another FFT/capture path.
+The compact panel includes a small **clickable waterfall beneath Show/Hide**. **Left-click a carrier to tune to it**, using the same peak snapping and 1 Hz VFO tuning as the full view. **Right-click for the same measurements and actions**, including **Use for AM CCC**, pinning and copying a measurement. These actions work while the full window is hidden; the selected carrier is marked in both views. The compact waterfall follows the current view, continues updating while the full window is hidden and respects **Freeze**. Open the full window for wheel zoom, panning and display settings. Dragging across the compact waterfall does not tune. The preview shares the existing IQ analysis rather than starting another FFT/capture path.
 
 The full interface can also be docked: clear **Use compact Show/Hide panel**. Window bounds and display preferences are saved on normal exit. Hiding the full window leaves enabled analysis running. It does not start the radio or choose a receiver.
 
