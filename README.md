@@ -1,8 +1,12 @@
-# Carrier View for SDR# — 1.0.2
+# Carrier View for SDR# — 1.0.3
 
 High-resolution carrier spectrum and waterfall, precise trace selection for native AM CCC, receiver calibration, MWLIST offset candidates/logging, persistent Carrier Tracker. The Studio interface offers side/horizontal compact waterfalls and a full Show/Hide window. The installed version is visible in both.
 
 For compatible SDR# Beta 1922 / .NET 10 on Windows. The managed plugin is AnyCPU. This release is checked inside current x86, current x64 and March x64 SDR#; see VALIDATION.md for exact scope. Basic and targeted integration checks are not a full-suite or overnight RF certification. More receivers, very large watch sets and long x86 sessions still need field testing.
+
+## Compact waterfall fix in 1.0.3
+
+Corrects the compact panel row layout after Off-Air Alerts were removed. The waterfall now occupies the remaining dock space in both side and horizontal layouts, including narrow horizontal fallback. Existing settings, calibration, Carrier Tracker and MWLIST data are unchanged.
 
 ## Public update 1.0.2
 
